@@ -86,3 +86,19 @@ POINTS_LIVE_API_URL=
 ## 배포
 
 Next.js 빌드를 지원하는 플랫폼에 배포할 수 있습니다. Cloudflare 배포를 고려해 `.openai/hosting.json`에 빌드 명령과 업로드 스토리지 목적을 남겼습니다. 실제 Cloudflare Pages/Workers 환경에서는 PostgreSQL 접근 방식, Redis 제공자, 이미지 업로드 저장소를 배포 환경에 맞게 연결하세요.
+
+### Cloudflare Workers & Pages 등록
+
+Cloudflare dashboard에서 Workers & Pages → 애플리케이션 생성 → Import a repository를 선택한 뒤 GitHub 저장소 `grampus0809-svg/26.07.31`을 연결합니다.
+
+설정값:
+
+```text
+Project name: mintarena-portal
+Production branch: main
+Build command: npm run build:worker
+Deploy command: npx wrangler deploy
+Root directory: /
+```
+
+배포 설정은 `wrangler.toml`에 들어 있습니다. 실제 운영 데이터 연동이 필요하면 Cloudflare 프로젝트 환경변수에 `DATABASE_URL`, `REDIS_URL`, `SPORTS_SCORE_API_URL`, `BACCARAT_STATE_API_URL`, `MINIGAME_WIDGET_API_URL`, `POINTS_LIVE_API_URL`, `EXTERNAL_API_TOKEN`을 등록하세요.
