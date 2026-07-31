@@ -1,23 +1,5 @@
 {
   "project_id": "appgprj_6a6c4c776dd4819190f9b4ce05a96790",
-  "framework": "nextjs",
-  "buildCommand": "npm run build",
-  "outputDirectory": ".next",
-  "environment": {
-    "DATABASE_URL": null,
-    "REDIS_URL": null,
-    "NEXT_PUBLIC_SITE_URL": null,
-    "EXTERNAL_API_TOKEN": null,
-    "SPORTS_SCORE_API_URL": null,
-    "BACCARAT_STATE_API_URL": null,
-    "MINIGAME_WIDGET_API_URL": null,
-    "POINTS_LIVE_API_URL": null
-  },
-  "storage": {
-    "uploads": {
-      "type": "r2",
-      "binding": "UPLOADS",
-      "purpose": "community image and GIF uploads"
-    }
-  }
+  "d1": null,
+  "r2": null
 }
