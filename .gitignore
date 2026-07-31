@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+dist
+.env
+.env*.local
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dev.log
+dev.err.log
+.DS_Store
+.vercel
+.wrangler
